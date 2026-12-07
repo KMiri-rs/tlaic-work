@@ -1,0 +1,3 @@
+[submodule "KeeCo"]
+	path = KeeCo
+	url = https://github.com/TongmingLAIC/KeeCo.git

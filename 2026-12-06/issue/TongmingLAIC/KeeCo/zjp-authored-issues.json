@@ -1,0 +1,499 @@
+[
+  {
+    "createdAt": "2026-11-30T14:53:10Z",
+    "number": 761,
+    "state": "OPEN",
+    "title": "android 端：模型接入失败",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/761"
+  },
+  {
+    "createdAt": "2026-11-29T12:25:37Z",
+    "number": 702,
+    "state": "CLOSED",
+    "title": "GitHub 会话连接使用 Device Flow 返回 404，并被包装成 500",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/702"
+  },
+  {
+    "createdAt": "2026-11-29T06:45:03Z",
+    "number": 687,
+    "state": "CLOSED",
+    "title": "`settings/models` 模型接入选择双滚动条交互怪癖",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/687"
+  },
+  {
+    "createdAt": "2026-11-28T02:32:18Z",
+    "number": 617,
+    "state": "OPEN",
+    "title": "bug(office): 分栏符占据独立正文行，缺少完整的换栏布局与编辑语义",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/617"
+  },
+  {
+    "createdAt": "2026-11-25T03:03:41Z",
+    "number": 378,
+    "state": "OPEN",
+    "title": "feat(office): 安全删除含复杂引用与对象的工作表",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/378"
+  },
+  {
+    "createdAt": "2026-11-25T03:03:32Z",
+    "number": 377,
+    "state": "OPEN",
+    "title": "feat(office): 安全重命名含复杂引用与对象的工作表",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/377"
+  },
+  {
+    "createdAt": "2026-11-24T13:13:03Z",
+    "number": 354,
+    "state": "CLOSED",
+    "title": "Sheet：实现工作表重命名和删除功能",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/354"
+  },
+  {
+    "createdAt": "2026-11-24T03:19:54Z",
+    "number": 308,
+    "state": "CLOSED",
+    "title": "bug(office): 表格插入图表缺少显示及可持久化的位置交互",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/308"
+  },
+  {
+    "createdAt": "2026-11-23T15:04:06Z",
+    "number": 290,
+    "state": "CLOSED",
+    "title": "Sheet：底部栏未固定，依赖显示比例显示",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/290"
+  },
+  {
+    "createdAt": "2026-11-23T13:45:39Z",
+    "number": 285,
+    "state": "CLOSED",
+    "title": "feat(office): let users choose whether sorting keeps a header row",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/285"
+  },
+  {
+    "createdAt": "2026-11-23T13:15:12Z",
+    "number": 284,
+    "state": "OPEN",
+    "title": "Excel: support interactive spreadsheet filters",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/284"
+  },
+  {
+    "createdAt": "2026-11-23T03:11:20Z",
+    "number": 259,
+    "state": "CLOSED",
+    "title": "Excel 表格：选区同时含已合并与未合并单元格时合并失败（混合合并状态）",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/259"
+  },
+  {
+    "createdAt": "2026-11-23T03:11:09Z",
+    "number": 258,
+    "state": "CLOSED",
+    "title": "Excel 表格：水平方向合并失败，提示「修改内容无法提交……未保存草稿已保留」（垂直合并正常）",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/258"
+  },
+  {
+    "createdAt": "2026-11-23T02:45:54Z",
+    "number": 256,
+    "state": "CLOSED",
+    "title": "合并后首单元格样式未应用到整个合并区域：边缘样式是默认的",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/256"
+  },
+  {
+    "createdAt": "2026-11-23T02:45:42Z",
+    "number": 255,
+    "state": "CLOSED",
+    "title": "「取消合并」不可用：选中已合并单元格后菜单项仍是禁用态",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/255"
+  },
+  {
+    "createdAt": "2026-11-23T02:45:31Z",
+    "number": 254,
+    "state": "CLOSED",
+    "title": "表格工具栏「合并」入口不直观：小箭头暗色下不可见、图标不表意",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/254"
+  },
+  {
+    "createdAt": "2026-11-23T02:27:32Z",
+    "number": 253,
+    "state": "CLOSED",
+    "title": "Excel：`office-formula-bar` 应放置于底部",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/253"
+  },
+  {
+    "createdAt": "2026-11-23T01:55:37Z",
+    "number": 252,
+    "state": "CLOSED",
+    "title": "PPT：底部栏高度占据太多行",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/252"
+  },
+  {
+    "createdAt": "2026-11-22T14:39:37Z",
+    "number": 221,
+    "state": "CLOSED",
+    "title": "`release-manifest.json` 全局摘要头部使并发 PR 必然冲突并持续膨胀仓库",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/221"
+  },
+  {
+    "createdAt": "2026-11-22T08:52:44Z",
+    "number": 209,
+    "state": "CLOSED",
+    "title": "`npm run dev web` 触发 3748 个 errors",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/209"
+  },
+  {
+    "createdAt": "2026-11-22T08:49:09Z",
+    "number": 206,
+    "state": "CLOSED",
+    "title": "PPT：工具链字体菜单图标都不可见",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/206"
+  },
+  {
+    "createdAt": "2026-11-22T08:41:52Z",
+    "number": 205,
+    "state": "CLOSED",
+    "title": "`npm run dev web` 数据兼容报错",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/205"
+  },
+  {
+    "createdAt": "2026-11-21T11:10:19Z",
+    "number": 184,
+    "state": "CLOSED",
+    "title": "PPT：内置标题无法选择和编辑",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/184"
+  },
+  {
+    "createdAt": "2026-11-21T10:58:36Z",
+    "number": 183,
+    "state": "CLOSED",
+    "title": "PPT：resize 文本框期间导致文本内容缩放",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/183"
+  },
+  {
+    "createdAt": "2026-11-21T09:11:18Z",
+    "number": 180,
+    "state": "CLOSED",
+    "title": "`office` PPT 字体菜单选中文本框时不报告混合字体（无文字选区未聚合作 run）",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/180"
+  },
+  {
+    "createdAt": "2026-11-20T10:24:59Z",
+    "number": 145,
+    "state": "CLOSED",
+    "title": "PPT：文本框内换行导致样式消失",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/145"
+  },
+  {
+    "createdAt": "2026-11-20T09:43:39Z",
+    "number": 142,
+    "state": "CLOSED",
+    "title": "PPT：下划线样式无法应用于选择文本",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/142"
+  },
+  {
+    "createdAt": "2026-11-20T09:35:39Z",
+    "number": 141,
+    "state": "CLOSED",
+    "title": "PPT：上下标文字的下划线与正常文字不连续",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/141"
+  },
+  {
+    "createdAt": "2026-11-20T05:07:27Z",
+    "number": 136,
+    "state": "CLOSED",
+    "title": "PPT：`office-ppt-page-actions` 不应该占据画布上方单独一行",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/136"
+  },
+  {
+    "createdAt": "2026-11-20T03:39:35Z",
+    "number": 135,
+    "state": "CLOSED",
+    "title": "PPT：文本框改为所见即所得的原位编辑",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/135"
+  },
+  {
+    "createdAt": "2026-11-19T09:30:03Z",
+    "number": 117,
+    "state": "CLOSED",
+    "title": "`tenant/models` 模型详情不需要新开窗口、样式不美观",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/117"
+  },
+  {
+    "createdAt": "2026-11-19T09:11:21Z",
+    "number": 116,
+    "state": "CLOSED",
+    "title": "`console/models` 跨租户管理范围下模型列表与详情的租户口径不一致",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/116"
+  },
+  {
+    "createdAt": "2026-11-19T02:58:44Z",
+    "number": 107,
+    "state": "CLOSED",
+    "title": "PPT：“暂未能确认保存结果，修改已保留”无法继续编辑",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/107"
+  },
+  {
+    "createdAt": "2026-11-19T02:41:56Z",
+    "number": 106,
+    "state": "CLOSED",
+    "title": "`files` 鼠标扫过文件清单时文件高亮与背景长度不匹配",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/106"
+  },
+  {
+    "createdAt": "2026-11-18T13:23:30Z",
+    "number": 95,
+    "state": "CLOSED",
+    "title": "PPT：文本框拖拽之后短暂停留在原地",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/95"
+  },
+  {
+    "createdAt": "2026-11-18T12:57:25Z",
+    "number": 93,
+    "state": "CLOSED",
+    "title": "`files` 调整 sess-tabs 整体布局",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/93"
+  },
+  {
+    "createdAt": "2026-11-18T12:03:20Z",
+    "number": 91,
+    "state": "CLOSED",
+    "title": "PPT：单击文本框显示的属性框不应该放置在画布上方",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/91"
+  },
+  {
+    "createdAt": "2026-11-18T11:03:50Z",
+    "number": 90,
+    "state": "CLOSED",
+    "title": "PPT：实现工具栏字体菜单的功能",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/90"
+  },
+  {
+    "createdAt": "2026-11-18T10:14:50Z",
+    "number": 88,
+    "state": "CLOSED",
+    "title": "PPT：上下方向键只在确认 slide 焦点之后才生效",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/88"
+  },
+  {
+    "createdAt": "2026-11-18T07:03:54Z",
+    "number": 79,
+    "state": "CLOSED",
+    "title": "PPT：点击切换 slide 重新绘制整个 ppt 组件窗口",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/79"
+  },
+  {
+    "createdAt": "2026-11-18T06:09:39Z",
+    "number": 78,
+    "state": "CLOSED",
+    "title": "PPT：全屏播放不正确",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/78"
+  },
+  {
+    "createdAt": "2026-11-18T03:05:22Z",
+    "number": 67,
+    "state": "CLOSED",
+    "title": "`console/users` 样式需要微调",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/67"
+  },
+  {
+    "createdAt": "2026-11-16T09:52:56Z",
+    "number": 53,
+    "state": "CLOSED",
+    "title": "`console` 子页面标签与编辑器标签风格不符",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/53"
+  },
+  {
+    "createdAt": "2026-11-16T09:04:24Z",
+    "number": 51,
+    "state": "CLOSED",
+    "title": "ppt 标签页签的文件名按钮悬浮变色不美观",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/51"
+  },
+  {
+    "createdAt": "2026-11-16T07:40:43Z",
+    "number": 49,
+    "state": "CLOSED",
+    "title": "KeeCo 本地服务未能启动",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/49"
+  },
+  {
+    "createdAt": "2026-11-16T03:00:34Z",
+    "number": 46,
+    "state": "CLOSED",
+    "title": "`tenant/users` 用户查询和邀请失败",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/46"
+  },
+  {
+    "createdAt": "2026-11-14T13:38:45Z",
+    "number": 43,
+    "state": "CLOSED",
+    "title": "`platform/usage` .keeco-usage-choice 区域只在局部可点击",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/43"
+  },
+  {
+    "createdAt": "2026-11-14T13:06:44Z",
+    "number": 41,
+    "state": "CLOSED",
+    "title": "`platform/instances` 右侧统计面板应该顶格放置",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/41"
+  },
+  {
+    "createdAt": "2026-11-13T12:12:56Z",
+    "number": 39,
+    "state": "CLOSED",
+    "title": "`console` 控制台周期按钮在鼠标经过的时候出现抖动",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/39"
+  },
+  {
+    "createdAt": "2026-11-13T12:06:10Z",
+    "number": 38,
+    "state": "CLOSED",
+    "title": "`authorizations` 谁可以做什么 - 筛选和搜索行上下间隙不美观",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/38"
+  },
+  {
+    "createdAt": "2026-11-13T11:14:19Z",
+    "number": 36,
+    "state": "CLOSED",
+    "title": "`automations` 页面布局不正确、图标产生抖动",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/36"
+  },
+  {
+    "createdAt": "2026-11-13T10:42:29Z",
+    "number": 34,
+    "state": "CLOSED",
+    "title": "`session/agenda?tab=sources` 日程来源样式与设计稿不符",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/34"
+  },
+  {
+    "createdAt": "2026-11-13T10:26:35Z",
+    "number": 33,
+    "state": "CLOSED",
+    "title": "在切换浏览器标签页时“项目与会话”面板内容抖动",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/33"
+  },
+  {
+    "createdAt": "2026-11-13T10:14:56Z",
+    "number": 32,
+    "state": "CLOSED",
+    "title": "创建和修改 ppt 文件会产生多个 `preview.svg`",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/32"
+  },
+  {
+    "createdAt": "2026-11-13T03:01:07Z",
+    "number": 31,
+    "state": "CLOSED",
+    "title": "新建项目 -> 添加本地文件 功能失效",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/31"
+  },
+  {
+    "createdAt": "2026-11-13T02:42:35Z",
+    "number": 29,
+    "state": "CLOSED",
+    "title": "浏览器切换到 Keeco 会话短暂出现“正在读取远端会话…”",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/29"
+  },
+  {
+    "createdAt": "2026-11-12T14:35:39Z",
+    "number": 27,
+    "state": "CLOSED",
+    "title": "主页面的二级悬浮菜单不如控制台的流畅",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/27"
+  },
+  {
+    "createdAt": "2026-11-12T12:00:23Z",
+    "number": 25,
+    "state": "CLOSED",
+    "title": "`tenant/agent/studio` 智能体管理 - 版本与发布：内容与设计稿不符",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/25"
+  },
+  {
+    "createdAt": "2026-11-12T11:11:20Z",
+    "number": 23,
+    "state": "CLOSED",
+    "title": "`tenant/agent/studio` 智能体管理 - 能力与权限：内容与设计稿不符",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/23"
+  },
+  {
+    "createdAt": "2026-11-12T11:04:19Z",
+    "number": 22,
+    "state": "CLOSED",
+    "title": "`tenant/agent/studio` 智能体管理 - 配置：组件布局错乱、内容与设计稿不符",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/22"
+  },
+  {
+    "createdAt": "2026-11-12T07:39:16Z",
+    "number": 17,
+    "state": "CLOSED",
+    "title": "主页面会话框模型 icon 重复",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/17"
+  },
+  {
+    "createdAt": "2026-11-12T03:26:51Z",
+    "number": 12,
+    "state": "CLOSED",
+    "title": "WorkspaceAccountMenu “帮助”和其他按钮样式不一致",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/12"
+  },
+  {
+    "createdAt": "2026-11-12T03:00:12Z",
+    "number": 11,
+    "state": "CLOSED",
+    "title": "`tenant/models` 头部组件布局与设计稿不一致",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/11"
+  },
+  {
+    "createdAt": "2026-11-12T02:49:39Z",
+    "number": 10,
+    "state": "CLOSED",
+    "title": "`tenant/endpoints` 新增供应商 - 抽屉组件缺少一些信息展示",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/10"
+  },
+  {
+    "createdAt": "2026-11-12T02:43:36Z",
+    "number": 9,
+    "state": "CLOSED",
+    "title": "`tenant/tags` 头部组件与设计稿不一致",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/9"
+  },
+  {
+    "createdAt": "2026-11-12T02:35:46Z",
+    "number": 8,
+    "state": "CLOSED",
+    "title": "`tenant/session-monitor` 刷新按钮意外联动其他按钮、布局不正确",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/8"
+  },
+  {
+    "createdAt": "2026-11-12T02:10:56Z",
+    "number": 7,
+    "state": "CLOSED",
+    "title": "`tenant/workflows` 新建工作流 - 弹框宽度和滚动条不美观",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/7"
+  },
+  {
+    "createdAt": "2026-11-12T01:59:51Z",
+    "number": 6,
+    "state": "CLOSED",
+    "title": "`tenant/agent/studio` 智能体管理 - 对话外观：组件布局错乱、内容与设计稿不符",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/6"
+  },
+  {
+    "createdAt": "2026-11-11T14:27:56Z",
+    "number": 4,
+    "state": "CLOSED",
+    "title": "`console/agent` 页面 widget 布局太挤",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/4"
+  },
+  {
+    "createdAt": "2026-11-11T13:44:54Z",
+    "number": 2,
+    "state": "CLOSED",
+    "title": "`tests/setup-contract.test.ts` 测试失败",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/2"
+  },
+  {
+    "createdAt": "2026-11-11T12:53:16Z",
+    "number": 1,
+    "state": "CLOSED",
+    "title": "[Windows Build] 已配置模型，但会话内容发送失败",
+    "url": "https://github.com/TongmingLAIC/KeeCo/issues/1"
+  }
+]
